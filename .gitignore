@@ -1,4 +1,5 @@
-docs/latex/*
-!docs/latex/refman.pdf
-*.exe
+**/build/
+**/docs/doxygen/latex/
+ci-results/
 *.o
+*.exe

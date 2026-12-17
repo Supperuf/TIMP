@@ -1,0 +1,24 @@
+name: Doxygen documentation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  documentation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y doxygen graphviz make texlive-latex-extra texlive-lang-cyrillic texlive-fonts-recommended cm-super
+      - name: Build HTML and PDF for both projects
+        run: make -C Lab4 docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: doxygen-docs
+          path: |
+            Lab4/Program1_Gronsfeld/docs/doxygen/html/
+            Lab4/Program1_Gronsfeld/docs/doxygen/latex/refman.pdf
+            Lab4/Program2_TableCipher/docs/doxygen/html/
+            Lab4/Program2_TableCipher/docs/doxygen/latex/refman.pdf

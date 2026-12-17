@@ -1,0 +1,11 @@
+<map id="src/cipher_error.h" name="src/cipher_error.h">
+<area shape="rect" id="Node000001" title="Исключение при недопустимых входных данных." alt="" coords="125,5,260,31"/>
+<area shape="rect" id="Node000002" href="$TranspositionCipher_8cpp.html" title="Реализация табличной маршрутной перестановки." alt="" coords="5,152,204,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,38,113,56,91,80,86,98,87,117,100,151,95,152,82,118,80,97,86,77,110,51,139,34"/>
+<area shape="rect" id="Node000003" href="$TranspositionCipher_8h.html" title="Интерфейс табличной маршрутной перестановки." alt="" coords="101,79,285,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="195,44,195,79,190,79,190,44"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html" title="Консольный интерфейс шифратора." alt="" coords="248,152,353,177"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="245,34,275,51,299,77,307,97,309,117,306,152,301,152,304,117,302,98,294,80,271,55,242,38"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="170,115,121,154,117,150,166,110"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="223,109,284,150,282,154,220,114"/>
+</map>

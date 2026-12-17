@@ -1,0 +1,3 @@
+Command: make -C docs/doxygen/latex
+Output written on refman.pdf (21 pages, 213285 bytes).
+Verified: 21 pages; reference.pdf opens successfully.

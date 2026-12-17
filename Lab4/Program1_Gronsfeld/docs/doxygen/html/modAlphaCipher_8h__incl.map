@@ -1,0 +1,11 @@
+<map id="src/modAlphaCipher.h" name="src/modAlphaCipher.h">
+<area shape="rect" id="Node000001" title="Интерфейс шифра с циклическими сдвигами русского алфавита." alt="" coords="88,5,252,31"/>
+<area shape="rect" id="Node000002" href="$cipher__error_8h.html" title="Исключение при недопустимых входных данных." alt="" coords="5,79,116,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="154,33,92,73,89,69,151,28"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="141,79,199,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="173,31,173,65,167,65,167,31"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="224,79,287,104"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="185,29,233,68,229,72,182,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="17,152,104,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="63,104,63,138,58,138,58,104"/>
+</map>

@@ -1,0 +1,5 @@
+digraph UML {
+  graph [fontname="DejaVu Sans", bgcolor="white",pad=0.1];
+  node [shape=record, fontname="DejaVu Sans", fontsize=13, margin="0.15,0.12"];
+  c [label="{TranspositionCipher|- cols : std::size_t\l|+ TranspositionCipher(key : int)\l+ encrypt(text : const std::wstring&) : std::wstring\l+ decrypt(text : const std::wstring&) : std::wstring\l}"];
+}

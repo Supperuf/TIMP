@@ -1,0 +1,9 @@
+<map id="src/utf8.h" name="src/utf8.h">
+<area shape="rect" id="Node000001" title="Преобразование между UTF&#45;8 и широкими строками (C++17)." alt="" coords="93,5,175,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,79,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,33,69,72,66,68,118,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="103,79,165,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="137,31,137,65,131,65,131,31"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="189,79,247,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="149,29,195,67,192,72,146,33"/>
+</map>

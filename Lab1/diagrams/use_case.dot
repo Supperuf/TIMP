@@ -1,0 +1,14 @@
+graph UML {
+  graph [fontname="DejaVu Sans", bgcolor="white", rankdir=LR, pad=0.15, nodesep=0.35];
+  node [fontname="DejaVu Sans", fontsize=13];
+  edge [color="#383838"];
+  person [shape=plaintext,label="Пользователь"];
+  subgraph cluster_system {
+    label="Консольная программа"; style=rounded;
+    key [shape=ellipse,label="Установить ключ"];
+    en [shape=ellipse,label="Зашифровать текст"];
+    de [shape=ellipse,label="Расшифровать текст"];
+    quit [shape=ellipse,label="Завершить работу"];
+  }
+  person -- {key en de quit}
+}

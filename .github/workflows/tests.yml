@@ -1,0 +1,28 @@
+name: Unit tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install compiler and UnitTest++
+        run: sudo apt-get update && sudo apt-get install -y g++ make libunittest++-dev
+      - name: Compile independent programs
+        run: |
+          make -C Lab1
+          make -C Lab2
+          make -C Lab4
+      - name: Run unit tests
+        run: |
+          set -o pipefail
+          mkdir -p ci-results
+          make -C Lab3 test | tee ci-results/autonomous.txt
+          make -C Lab3 test-unittest | tee ci-results/unittest.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-results
+          path: ci-results/

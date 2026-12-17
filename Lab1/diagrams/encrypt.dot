@@ -1,0 +1,19 @@
+digraph Encryption {
+  graph [fontname="DejaVu Sans", bgcolor="white",pad=0.15, ranksep=0.28];
+  node [fontname="DejaVu Sans", fontsize=11, shape=box, style=rounded];
+  edge [fontname="DejaVu Sans", fontsize=10];
+  s [shape=oval,label="Начало"];
+  in [label="Получить текст S, ключ k\n n = длина S"];
+  init [label="result = пустая строка\n c = min(k, n) − 1"];
+  col [shape=diamond,label="c ≥ 0?"];
+  p [label="i = c"];
+  check [shape=diamond,label="i < n?"];
+  append [label="Добавить S[i] к result\n i = i + k"];
+  next [label="c = c − 1"];
+  ret [label="Вернуть result"];
+  end [shape=oval,label="Конец"];
+  s -> in -> init -> col; col -> p [label="да"]; p -> check;
+  check -> append [label="да"]; append -> check;
+  check -> next [label="нет"]; next -> col;
+  col -> ret [label="нет"]; ret -> end;
+}

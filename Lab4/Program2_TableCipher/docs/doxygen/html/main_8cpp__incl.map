@@ -1,0 +1,22 @@
+<map id="src/main.cpp" name="src/main.cpp">
+<area shape="rect" id="Node000001" title="Консольный интерфейс шифратора." alt="" coords="119,5,224,31"/>
+<area shape="rect" id="Node000002" href="$TranspositionCipher_8h.html" title="Интерфейс табличной маршрутной перестановки." alt="" coords="91,79,252,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,31,174,65,169,65,169,31"/>
+<area shape="rect" id="Node000003" href="$cipher__error_8h.html" title="Исключение при недопустимых входных данных." alt="" coords="40,152,151,177"/>
+<area shape="poly" id="edge9_Node000001_Node000003" title=" " alt="" coords="140,33,106,52,92,64,80,80,76,94,76,109,85,139,80,140,71,110,71,93,76,77,88,61,103,47,137,28"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,225,92,251"/>
+<area shape="poly" id="edge11_Node000001_Node000004" title=" " alt="" coords="144,33,107,53,70,81,49,103,35,124,28,147,30,177,40,212,35,213,25,178,23,147,30,122,45,100,67,77,104,48,142,28"/>
+<area shape="rect" id="Node000006" href="$utf8_8h.html" title="Преобразование между UTF&#45;8 и широкими строками (C++17)." alt="" coords="276,79,336,104"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="194,28,273,70,271,74,192,33"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="361,79,441,104"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="209,28,351,72,349,77,207,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="161,106,120,144,116,141,157,102"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="183,152,242,177"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="180,103,201,139,197,141,176,106"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="90,179,66,215,62,212,85,176"/>
+<area shape="poly" id="edge8_Node000006_Node000005" title=" " alt="" coords="293,106,240,146,237,141,289,102"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="356,152,429,177"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="322,102,370,141,366,145,318,106"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="270,152,331,177"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="308,105,305,139,300,138,302,104"/>
+</map>
